@@ -2,7 +2,7 @@
   "name": "django-model-visualizer",
   "displayName": "Django Model Visualizer",
   "description": "Parse Django models.py files, visualize relationships, export ER diagrams, and suggest performance improvements.",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "publisher": "OwaisRaza",
   "icon": "/images/logo.png",
   "engines": {
