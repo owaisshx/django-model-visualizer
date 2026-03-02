@@ -1,0 +1,45 @@
+{
+  "name": "django-model-visualizer",
+  "displayName": "Django Model Visualizer",
+  "description": "Parse Django models.py files, visualize relationships, export ER diagrams, and suggest performance improvements.",
+  "version": "0.0.2",
+  "publisher": "OwaisRaza",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:djangoModelVisualizer.openGraph",
+    "onCommand:djangoModelVisualizer.exportErDiagram",
+    "onCommand:djangoModelVisualizer.analyzePerformance"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "djangoModelVisualizer.openGraph",
+        "title": "Django Model Visualizer: Open Relationship Graph"
+      },
+      {
+        "command": "djangoModelVisualizer.exportErDiagram",
+        "title": "Django Model Visualizer: Export ER Diagram"
+      },
+      {
+        "command": "djangoModelVisualizer.analyzePerformance",
+        "title": "Django Model Visualizer: Analyze Model Performance"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.5"
+  }
+}
