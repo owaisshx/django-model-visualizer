@@ -4,6 +4,7 @@
   "description": "Parse Django models.py files, visualize relationships, export ER diagrams, and suggest performance improvements.",
   "version": "0.0.2",
   "publisher": "OwaisRaza",
+  "icon": "/images/logo.png",
   "engines": {
     "vscode": "^1.85.0"
   },
